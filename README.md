@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** Url patterns moved into [`@monstermann/stdlib`](https://github.com/MichaelOstermann/stdlib) as `Route.pattern`. This repository is archived.
+
 <div align="center">
 
 <h1>url-pattern</h1>
